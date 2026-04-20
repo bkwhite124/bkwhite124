@@ -26,4 +26,4 @@ Engineer with 10+ years of experience in the energy sector, now focused on apply
 - Workflow automation and efficiency improvements
 
 ## Contact
-- LinkedIn: [ADD LINK]
+- LinkedIn: https://www.linkedin.com/in/william-white-22a6627/
